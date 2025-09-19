@@ -1,0 +1,40 @@
+.box{
+    width: 200px;
+    height: 100px;
+    background-color: orange;
+    animation-name: umar;
+    animation-duration: 3s;
+    transform: scale(1) rotate(15deg) ;
+}
+
+.ota{
+    width: 1200px;
+    height: 600px;
+    background-color:red;
+}
+
+@keyframes umar{
+    0%{
+
+    }
+    20%{
+        transform: translate(400px) rotate(90deg);
+        background-color: blue;
+        border-radius: 50%;
+    }
+    50%{
+        transform: translate(400px, 400px);
+    }
+    75%{
+
+    }
+    100%{
+
+    }
+}
+
+.nom{
+    padding: 20px;
+}
+
+
